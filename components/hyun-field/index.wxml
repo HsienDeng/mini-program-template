@@ -1,0 +1,23 @@
+<!--components/hyun-field/index.wxml-->
+<view class="hyun-field">
+  <hyun-cell
+    title="{{ title }}"
+    hover-class="{{ false }}"
+  >
+    <view class="input-view">
+      <input
+        value="{{ innerValue }}"
+        disabled="{{ disabled }}"
+        placeholder="{{ placeholder }}"
+        class="input"
+        bind:input="changeInput"
+        bind:blur="changeBlur"
+        type="{{ type }}"
+        style="text-align: {{ textAlign }}"
+      />
+    </view>
+    <view class="placeholder">
+      <slot name="placeholder"></slot>
+    </view>
+  </hyun-cell>
+</view>

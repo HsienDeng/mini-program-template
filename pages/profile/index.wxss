@@ -1,0 +1,55 @@
+.profile {
+  background-color: #ededed;
+  height: 100%;
+}
+.profile .actions {
+  margin-top: 20rpx;
+  padding: 0 20rpx;
+  background-color: var(--color-default--);
+}
+.profile .actions-item {
+  display: flex;
+  align-items: center;
+  width: 100%;
+}
+.profile .actions-item-iconfont {
+  font-size: 40rpx;
+  margin-right: 20rpx;
+}
+.profile .actions-item .icon-setting {
+  color: var(--color-primary--);
+}
+.profile .actions-item .icon-erweima {
+  color: var(--color-warning--);
+}
+.profile .actions-item .icon-scanning {
+  color: var(--color-info--);
+}
+.profile .actions-item .cell {
+  flex: 1;
+}
+.profile .avatar-content {
+  background-color: var(--color-default--);
+  padding: 0 40rpx 0 20rpx;
+}
+.profile .info-action-item-frist {
+  border-bottom: none ;
+}
+.profile .info-action-avatar .desc {
+  font-size: 30rpx !important;
+}
+.profile .info-action-avatar {
+  border-bottom: none ;
+}
+.profile .info-action-avatar .text {
+  font-size: 40rpx;
+}
+.profile .info-action-avatar .card-component .left-img {
+  width: 140rpx;
+  height: 140rpx;
+  overflow: hidden;
+  border-radius: 15rpx !important;
+}
+.profile .btns {
+  margin-top: 20rpx;
+}

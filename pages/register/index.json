@@ -1,0 +1,6 @@
+{
+  "usingComponents": {
+    "register-action": "/pages/components/register/register-action/index"
+  },
+  "navigationBarTitleText": ""
+}

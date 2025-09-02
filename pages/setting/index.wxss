@@ -1,0 +1,4 @@
+/* pages/setting/index.wxss */
+.setting {
+  padding: 0 20rpx;
+}

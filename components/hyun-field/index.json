@@ -1,0 +1,6 @@
+{
+  "component": true,
+  "usingComponents": {
+    "hyun-cell": "/components/hyun-cell/index"
+  }
+}

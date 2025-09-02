@@ -1,0 +1,6 @@
+{
+  "navigationBarTitleText": "设置",
+  "usingComponents": {
+    "hyun-cell": "/components/hyun-cell/index"
+  }
+}

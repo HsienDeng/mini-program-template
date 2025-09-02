@@ -1,0 +1,24 @@
+.code-login .input-item {
+  margin-bottom: 10rpx;
+}
+.code-login .code-login-button {
+  margin-top: 40rpx;
+}
+.code-login .get-code button {
+  width: 160rpx !important;
+  height: 60rpx;
+}
+.code-login .user-notice {
+  margin-top: 20rpx;
+  display: flex;
+  font-size: 30rpx;
+}
+.code-login .user-notice .notice {
+  color: var(--color-not-acive--);
+}
+.code-login .user-notice .active {
+  color: var(--color-primary--);
+}
+.code-login .user-notice view {
+  display: inline-block;
+}

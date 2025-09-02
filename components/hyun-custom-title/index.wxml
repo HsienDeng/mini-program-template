@@ -1,0 +1,20 @@
+<!-- 自定义标题栏 -->
+<view class="nav">
+  <view
+    class="statusBar"
+    style="height:{{systemInfo.statusBarHeight}}px"
+  ></view>
+  <view
+    class="content"
+    style="width:{{capsuleInfo.left}}px;height:{{contentHeight}}px"
+  >
+    <text wx:if="{{ !isHome }}" class="iconfont icon-arrow-left-bold" bindtap="back"></text>
+    {{ title }}
+    <view
+      wx:if="{{ capsuleText }}"
+      class="capsule flex-center"
+      style="width:{{capsuleInfo.width}}px;height:{{capsuleInfo.height}}px"
+      bindtap="capsuleClick"
+    >{{ capsuleText }}</view>
+  </view>
+</view>

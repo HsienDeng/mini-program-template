@@ -1,0 +1,76 @@
+/* components/hyun-info-card/index.wxss */
+.card-component {
+  display: flex;
+  min-width: 0;
+  padding: 30rpx 0;
+  box-sizing: border-box;
+}
+
+.card-component.round {
+  border-radius: 20rpx;
+}
+
+.card-component .left-img.large {
+  width: 180rpx;
+  height: 180rpx;
+}
+
+.card-component .left-img.img-round {
+  border-radius: 50%;
+  overflow: hidden;
+}
+
+.card-component .left-img {
+  width: 110rpx;
+  height: 110rpx;
+}
+
+.card-component .left-img .iconfont {
+  font-size: 80rpx;
+}
+
+.card-component .left-img image {
+  width: 100%;
+  height: 100%;
+}
+
+
+.card-component .container {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  margin-left: 20rpx;
+  margin-right: 20rpx;
+}
+
+.card-component .container .title {
+  font-size: 30rpx;
+  font-weight: 500;
+  color: #212121;
+}
+
+.card-component .container .desc {
+  font-size: 22rpx;
+  font-weight: 500;
+  color: #999999;
+  margin-top: 10rpx;
+}
+
+.card-component .container.large .text{
+  font-size: 40rpx;
+  font-weight: 500;
+  color: #212121;
+}
+
+.card-component .container.large .desc{
+  font-size: 30rpx;
+  font-weight: 500;
+  color: #999999;
+}
+
+.card-component .right {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}

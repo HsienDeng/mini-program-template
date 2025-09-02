@@ -1,0 +1,8 @@
+{
+  "navigationBarTitleText": "更改手机",
+  "usingComponents": {
+    "g-input": "/components/hyun-input/index",
+    "g-button": "/components/hyun-button/index",
+    "code-login": "/pages/components/login/code-login/index"
+  }
+}

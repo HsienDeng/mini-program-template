@@ -1,0 +1,89 @@
+{
+  "pages": [
+    "pages/login/index",
+    "pages/home/index",
+    "pages/register/index",
+    "pages/profile/index",
+    "pages/setting/index",
+    "pages/setting-about/index",
+    "pages/setting-update/update-phone/index",
+    "pages/setting-update/update-password/index"
+  ],
+  "tabBar": {
+    "custom": true,
+    "color": "#6e6d6b",
+    "selectedColor": "#3d66d4",
+    "borderStyle": "white",
+    "backgroundColor": "#fff",
+    "list": [
+      {
+        "pagePath": "pages/home/index",
+        "text": "首页"
+      },
+      {
+        "pagePath": "pages/profile/index",
+        "text": "我的"
+      }
+    ]
+  },
+  "window": {
+    "navigationBarTextStyle": "white",
+    "navigationBarBackgroundColor": "#2c84ef",
+    "navigationBarTitleText": "微信小程序模板"
+  },
+  "sitemapLocation": "sitemap.json",
+  "usingComponents": {
+    "hyun-input": "/components/hyun-input/index",
+    "hyun-empty": "/components/hyun-empty/index",
+    "hyun-button": "/components/hyun-button/index",
+    "hyun-section": "/components/hyun-section/index",
+    "hyun-info-card": "/components/hyun-info-card/index",
+    "hyun-file-upload": "/components/hyun-file-upload/index",
+    "hyun-custom-title": "/components/hyun-custom-title/index",
+    "van-cell": "@vant/weapp/cell/index",
+    "van-cell-group": "@vant/weapp/cell-group/index",
+    "van-notice-bar": "@vant/weapp/notice-bar/index",
+    "van-search": "@vant/weapp/search/index",
+    "van-divider": "@vant/weapp/divider/index",
+    "van-icon": "@vant/weapp/icon/index",
+    "van-count-down": "@vant/weapp/count-down/index",
+    "van-button": "@vant/weapp/button/index",
+    "van-tag": "@vant/weapp/tag/index",
+    "van-card": "@vant/weapp/card/index",
+    "van-progress": "@vant/weapp/progress/index",
+    "van-submit-bar": "@vant/weapp/submit-bar/index",
+    "van-field": "@vant/weapp/field/index",
+    "van-radio": "@vant/weapp/radio/index",
+    "van-radio-group": "@vant/weapp/radio-group/index",
+    "van-sidebar": "@vant/weapp/sidebar/index",
+    "van-sidebar-item": "@vant/weapp/sidebar-item/index",
+    "van-empty": "@vant/weapp/empty/index",
+    "van-goods-action": "@vant/weapp/goods-action/index",
+    "van-goods-action-icon": "@vant/weapp/goods-action-icon/index",
+    "van-goods-action-button": "@vant/weapp/goods-action-button/index",
+    "van-popup": "@vant/weapp/popup/index",
+    "van-stepper": "@vant/weapp/stepper/index",
+    "van-sticky": "@vant/weapp/sticky/index",
+    "van-dialog": "@vant/weapp/dialog/index",
+    "van-swipe-cell": "@vant/weapp/swipe-cell/index",
+    "van-calendar": "@vant/weapp/calendar/index",
+    "van-switch": "@vant/weapp/switch/index",
+    "van-rate": "@vant/weapp/rate/index",
+    "van-uploader": "@vant/weapp/uploader/index",
+    "van-grid": "@vant/weapp/grid/index",
+    "van-grid-item": "@vant/weapp/grid-item/index",
+    "van-image": "@vant/weapp/image/index",
+    "van-tab": "@vant/weapp/tab/index",
+    "van-tabs": "@vant/weapp/tabs/index",
+    "van-dropdown-menu": "@vant/weapp/dropdown-menu/index",
+    "van-dropdown-item": "@vant/weapp/dropdown-item/index",
+    "van-tree-select": "@vant/weapp/tree-select/index"
+  },
+  "resolveAlias": {
+    "/*": "/*",
+    "common/*": "common/*",
+    "api/*": "api/*",
+    "store/*": "store/*",
+    "wxs/*": "wxs/*"
+  }
+}

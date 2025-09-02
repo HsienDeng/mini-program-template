@@ -1,0 +1,9 @@
+<!--components/hyun-empty/index.wxml-->
+<view class="empty flex-center custom-class">
+  <view class="container">
+    <text class="iconfont {{ icon }}"></text>
+    <view class="description">
+      {{ description }}
+    </view>
+  </view>
+</view>

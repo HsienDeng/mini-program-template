@@ -1,0 +1,15 @@
+.empty {
+  min-height: 300rpx;
+  align-content: stretch;
+}
+.empty .container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  font-size: 30rpx;
+  color: var(--color-not-acive--);
+}
+.empty .iconfont {
+  font-size: 80rpx;
+  margin-bottom: 20rpx;
+}

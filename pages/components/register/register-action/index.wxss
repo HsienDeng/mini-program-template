@@ -1,0 +1,31 @@
+.register-action {
+  padding: 80rpx 60rpx 0 60rpx;
+}
+.register-action .title {
+  font-size: 48rpx;
+  font-weight: 400;
+  color: #212121;
+  text-align: center;
+  margin-bottom: 40rpx;
+}
+.register-action .code-register-button {
+  margin-top: 40rpx;
+}
+.register-action .to-login {
+  margin-top: 20rpx;
+  text-align: right;
+  font-size: 24rpx;
+  font-weight: 400;
+  color: #333333;
+}
+.register-action .to-login .active {
+  color: var(--color-primary--);
+}
+.register-action .register-footer {
+  margin-top: 120rpx;
+  font-size: 28rpx;
+  color: var(--color-not-acive--);
+}
+.register-action .register-footer .active {
+  color: var(--color-primary--);
+}

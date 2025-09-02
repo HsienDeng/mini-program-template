@@ -1,0 +1,19 @@
+var style = require("../../../wxs/style.wxs")
+
+function cellStyle(data) {
+  return style([
+    data.showLeft ? 'left-header header' : 'header',
+    'custom-class'
+  ])
+}
+
+function hoverStyle(hoverClass) {
+  return style([
+    hoverClass ? 'header-active' : ''
+  ])
+}
+
+module.exports = {
+  cellStyle: cellStyle,
+  hoverStyle: hoverStyle,
+};

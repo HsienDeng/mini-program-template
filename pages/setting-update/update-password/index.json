@@ -1,0 +1,7 @@
+{
+  "navigationBarTitleText": "设置密码",
+  "usingComponents": {
+    "hyun-field": "/components/hyun-field/index",
+    "hyun-button": "/components/hyun-button/index"
+  }
+}

@@ -1,0 +1,10 @@
+<!--components/g-button/index.wxml-->
+<wxs src="./wxs/index.wxs" module="styleModule"></wxs>
+<button
+  loading="{{ loading }}"
+  disabled="{{ disabled || loading }}"
+  class="{{ styleModule.buttonStyle({ text, type, round, loading }) }}  {{ 'button-' + size }}"
+  hover-class="{{ disabled || loading ? '' : 'button-active hover-class'}}"
+>
+  <slot></slot>
+</button>

@@ -1,0 +1,61 @@
+.login {
+  overflow-y: hidden;
+}
+.login .logo-container {
+  font-size: 35rpx;
+  font-weight: 400;
+  color: #212121;
+}
+.login .logo-container.m-t-150 {
+  margin-top: 60rpx;
+}
+.login .logo-container.m-t-20 {
+  margin-top: 20rpx;
+}
+.login .logo-content {
+  width: 165rpx;
+  height: 155rpx;
+  background: var(--color-primary--);
+  border-radius: 36rpx;
+}
+.login .logo-content .image {
+  width: 100rpx;
+  height: 100rpx;
+}
+.login .login-action {
+  padding: 60rpx 90rpx;
+}
+.login .login-action .login-btns {
+  width: 100%;
+  display: inline-flex;
+  flex-direction: row;
+  justify-content: space-between;
+}
+.login .login-type {
+  display: flex;
+  padding: 80rpx 50rpx 50rpx 50rpx;
+  justify-content: center;
+}
+.login .login-type .item {
+  display: flex;
+}
+.login .login-type .item .btn {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  height: 120rpx;
+  font-size: 26rpx;
+  background-color: #ffffff;
+}
+.login .login-type .item .btn .iconfont {
+  font-size: 40rpx;
+  color: var(--color-info--);
+  line-height: 42rpx;
+}
+.login .login-footer {
+  font-size: 28rpx;
+  color: var(--color-not-acive--);
+}
+.login .login-footer .active {
+  color: var(--color-primary--);
+}

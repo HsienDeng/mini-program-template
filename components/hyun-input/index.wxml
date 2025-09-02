@@ -1,0 +1,49 @@
+<!--components/g-input/index.wxml-->
+<wxs
+  src="./wxs/index.wxs"
+  module="styleModule"
+></wxs>
+<view class="{{ styleModule.inputStyle({ border, borderPosition, borderRound, borderPosition, size, focus }) }}">
+  <view
+    wx:if="{{ leftIcon }}"
+    class="left-icon-view flex-center"
+  >
+    <text class="iconfont {{ leftIcon }}"></text>
+  </view>
+  <include
+    wx:if="{{ inputType === 'input' }}"
+    src="./component/input.wxml"
+  />
+  <include
+    wx:else
+    src="./component/textarea"
+  />
+  <view
+    wx:if="{{ password === true && showPassword === true }}"
+    class="password-eye"
+  >
+    <text
+      wx:if="{{ openPasswordEye }}"
+      class="iconfont icon-eye"
+      data-status="yes"
+      bindtap="switchInputType"
+    ></text>
+    <text
+      wx:else
+      class="iconfont icon-eye-close"
+      data-status="no"
+      bindtap="switchInputType"
+    ></text>
+  </view>
+  <view
+    wx:if="{{ clear && innerValue  }}"
+    class="clear-icon"
+    bindtap="clearInput"
+  >
+    <text class="iconfont icon-error"></text>
+    <!-- <image src="/images/clear.png"></image> -->
+  </view>
+  <view class="button-view">
+    <slot name="button" />
+  </view>
+</view>

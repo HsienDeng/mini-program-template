@@ -1,0 +1,42 @@
+.file-upload {
+  display: flex;
+}
+.file-upload .file-list {
+  display: flex;
+  flex-flow: wrap;
+}
+.file-upload .file-list .item {
+  width: 200rpx;
+  height: 200rpx;
+  margin-top: 10rpx;
+  margin-right: 10rpx;
+  position: relative;
+}
+.file-upload .file-list .item .item-delete {
+  position: absolute;
+  font-size: 20rpx;
+  width: 30rpx;
+  height: 30rpx;
+  background-color: #494949;
+  color: #ffffff;
+  top: 0;
+  right: 0;
+  z-index: 99;
+  border-radius: 0 0 0 12rpx;
+}
+.file-upload .file-list .item image {
+  width: 100%;
+  height: 100%;
+}
+.file-upload-wrapper {
+  margin-right: 10rpx;
+  width: 200rpx;
+  height: 200rpx;
+}
+.file-upload-wrapper-upload {
+  background-color: #f7f8fa;
+}
+.file-upload-wrapper-upload .iconfont {
+  font-size: 58rpx;
+  color: #dcdee0;
+}

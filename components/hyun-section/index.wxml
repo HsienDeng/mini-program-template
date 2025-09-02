@@ -1,0 +1,10 @@
+<view class="{{showLeft ? 'left-header header' : 'header'}}">
+  <view class="title">{{title}}</view>
+  <view class="right" wx:if="{{showRight}}" bindtap="handleRightClick">
+    <view class="slot"><slot></slot></view>
+    <view class="default">
+      <text>{{rightText}}</text>
+      <text class="iconfont icon-arrow-right"></text>
+    </view>
+  </view>
+</view>

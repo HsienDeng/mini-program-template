@@ -1,0 +1,45 @@
+<!--pages/components/pwd-login/index.wxml-->
+<view class="pwd-login">
+  <view class="input-item">
+    <g-input
+      model:value="{{ username }}"
+      placeholder="请输入手机号"
+      border-position="bottom"
+      left-icon="icon-mobile-phone"
+    />
+  </view>
+  <view class="input-item">
+    <g-input
+      model:value="{{ password }}"
+      password
+      clear="{{ true }}"
+      placeholder="请输入密码"
+      border-position="bottom"
+      left-icon="icon-lock"
+    />
+  </view>
+  <view class="input-item">
+    <g-input
+      model:value="{{ code }}"
+      placeholder="请输入验证码"
+      border-position="bottom"
+      left-icon="icon-security"
+    >
+      <image
+        slot="button"
+        class="codeImage"
+        src="{{codeImage}}"
+        bindtap="getAuthCode"
+      ></image>
+    </g-input>
+  </view>
+  <view class="w-full code-login-button">
+    <g-button
+      type="primary"
+      loading="{{ pageLoading }}"
+      round
+      size="large"
+      bindtap="handleLoginClick"
+    >登录</g-button>
+  </view>
+</view>

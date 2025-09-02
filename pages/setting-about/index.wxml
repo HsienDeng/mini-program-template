@@ -1,0 +1,31 @@
+<!--pages/setting-about/index.wxml-->
+<view class="about">
+  <view class="logo">
+    <view class="logo-container flex-center m-t-150">
+      <view class="logo-content flex-center">
+        <image
+          src="/images/logo.png"
+          class="image"
+        ></image>
+      </view>
+    </view>
+    <view class="logo-container flex-center m-t-20">
+      <view class="logo-text">
+        微信小程序模板
+      </view>
+    </view>
+    <view class="logo-container flex-center m-t-20">
+      <view class="logo-text">
+        Version {{ version }}
+      </view>
+    </view>
+  </view>
+  <view style="padding: 0 40rpx;">
+    <hyun-cell
+      title="检查新版本"
+      rightText=""
+      iconSrc=""
+      bindtap="checkUpdate"
+    />
+  </view>
+</view>

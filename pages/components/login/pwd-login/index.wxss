@@ -1,0 +1,7 @@
+.pwd-login .codeImage {
+  width: 180rpx;
+  height: 80rpx;
+}
+.pwd-login .code-login-button {
+  margin-top: 40rpx;
+}

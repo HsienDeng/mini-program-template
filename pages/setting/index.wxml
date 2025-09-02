@@ -1,0 +1,21 @@
+<!--pages/setting/index.wxml-->
+<view class="setting">
+  <hyun-cell
+    title="更换手机"
+    rightText=""
+    iconSrc="icon-mobile-phone"
+    bindtap="updatePhone"
+  />
+  <hyun-cell
+    title="修改密码"
+    rightText=""
+    iconSrc="icon-lock"
+    bindtap="updatePassword"
+  />
+  <hyun-cell
+    title="关于我们"
+    rightText=""
+    iconSrc="icon-prompt"
+    bindtap="prompt"
+  />
+</view>

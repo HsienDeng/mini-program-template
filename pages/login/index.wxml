@@ -1,0 +1,52 @@
+<!--pages/login/index.wxml-->
+<view class="login w-full">
+  <view class="logo-container flex-center m-t-150">
+    <view class="logo-content flex-center">
+      <image
+        src="/images/logo.png"
+        class="image"
+      ></image>
+    </view>
+  </view>
+  <view class="logo-container flex-center m-t-20">
+    <view class="logo-text">
+      微信小程序模板
+    </view>
+  </view>
+  <view class="login-action">
+    <!-- 验证码登录 -->
+    <code-login wx:if="{{ currentLogin === 'code-login' }}"></code-login>
+    <!-- 密码登录 -->
+    <pwd-login wx:else></pwd-login>
+    <!-- 切换操作栏 -->
+    <view class="login-btns">
+      <hyun-button
+        text
+        type="primary"
+        bindtap="goRegister"
+      >新用户注册</hyun-button>
+      <hyun-button
+        text
+        type="primary"
+        bindtap="switchLoginType"
+      >
+        {{ currentLogin === 'code-login' ? '密码登录' : '验证码登录' }}
+      </hyun-button>
+    </view>
+    <view class="login-type">
+      <view class="wechat item">
+        <button
+          class="btn"
+          open-type="getPhoneNumber"
+          bindgetphonenumber="getPhoneNumber"
+        >
+          <text class="iconfont icon-weixin" ></text>
+          微信
+        </button>
+      </view>
+    </view>
+    <view class="login-footer">
+      登录即代表同意<text class="active">XXXXX《用户协议须知》</text>，并授权使用您的信息以便您统一管理。
+    </view>
+  </view>
+</view>

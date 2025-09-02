@@ -1,0 +1,17 @@
+/* eslint-disable */
+
+/**
+ * 根据style数组返回最终style
+ * @param {Array} styles 
+ */
+function style(styles, ig = " ") {
+  var fnallStyles = []
+  styles.forEach(function(item) {
+    if (item) {
+      fnallStyles.push(item)
+    }
+  })
+  return fnallStyles.join(ig)
+}
+
+module.exports = style;

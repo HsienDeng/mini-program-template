@@ -1,0 +1,17 @@
+/* pages/setting-update/update-password/index.wxss */
+.update-password {
+  padding: 20rpx;
+}
+
+.update-password .code-button {
+  margin-top: 20rpx;
+}
+
+.update-password .toast {
+  margin-top: 20rpx;
+  font-size: 26rpx;
+}
+
+.update-password .custom-field .right{
+  width: 550rpx !important;
+}

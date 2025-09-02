@@ -1,0 +1,17 @@
+var style = require("../../../wxs/style.wxs")
+
+function buttonStyle(data) {
+  return style([
+    'button',
+    'custom-class',
+    data.text ? 'text-button' : '',
+    data.type ? 'button-' + data.type : '',
+    data.size ? 'button-' + size : '',
+    data.round ? 'button-round' : '',
+    data.loading ? 'button-' + data.type + '-loading button-loading' : ''
+  ])
+}
+
+module.exports = {
+  buttonStyle: buttonStyle
+}

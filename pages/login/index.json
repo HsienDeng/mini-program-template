@@ -1,0 +1,10 @@
+{
+  "usingComponents": {
+    "code-login": "/pages/components/login/code-login/index",
+    "pwd-login": "/pages/components/login/pwd-login/index",
+    "hyun-button": "/components/hyun-button/index"
+  },
+  "navigationBarTitleText": "",
+  "navigationBarBackgroundColor": "#ffffff",
+  "navigationBarTextStyle": "black"
+}

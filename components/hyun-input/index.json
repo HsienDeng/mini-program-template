@@ -1,0 +1,6 @@
+{
+  "component": true,
+  "usingComponents": {
+    "g-button": "/components/hyun-button/index"
+  }
+}

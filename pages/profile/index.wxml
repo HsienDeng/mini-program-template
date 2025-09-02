@@ -1,0 +1,50 @@
+<!--pages/profile/index.wxml-->
+<view class="profile">
+  <view class="avatar-content">
+    <hyun-cell
+      rightText=""
+      hover-class="{{ false }}"
+      bindtap="toInfoPage"
+      custom-class="info-action-item info-action-avatar"
+    >
+      <view
+        slot="content"
+        class="info-card"
+      >
+        <hyun-info-card
+          imgUrl="{{ userInfo.avatarUrl }}"
+          titleText="{{ userInfo.nickName }}"
+          descText="{{ userInfo.phonenumber }}"
+          custom-class="custom-info-card"
+        />
+      </view>
+    </hyun-cell>
+    <!-- 分割线 -->
+    <view class="split-line"></view>
+  </view>
+
+  <view class="actions">
+    <!-- 设置 -->
+    <view class="actions-item">
+      <text class="iconfont icon-setting actions-item-iconfont"></text>
+      <hyun-cell
+        title="设置"
+        rightText=""
+        iconSrc=""
+        custom-class="info-action-item info-action-item-frist"
+        bindtap="settingTap"
+        class="cell"
+        hover-class="{{ false }}"
+      />
+    </view>
+
+  </view>
+  <!-- 退出登录 -->
+  <view class="btns">
+    <hyun-button
+      size="large"
+      bindtap="logout"
+    >退出登录</hyun-button>
+  </view>
+
+</view>

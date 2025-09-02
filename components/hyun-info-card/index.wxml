@@ -1,0 +1,31 @@
+<!--components/hyun-info-card/index.wxml-->
+<view class="card-component custom-class {{ round && 'round' }}">
+  <view
+    wx:if="{{ imgUrl || leftIcon }}"
+    class="left-img flex-center {{ size }} {{ imgRound && 'img-round' }}"
+  >
+    <image
+      wx:if="{{ imgUrl }}"
+      class="menu-img"
+      src="{{ imgUrl }}"
+    ></image>
+    <text
+      wx:if="{{ !imgUrl && leftIcon }}"
+      class="iconfont {{ leftIcon }}"
+    ></text>
+  </view>
+  <view class="container {{ size }}">
+    <view class="text">{{ titleText }}</view>
+    <view class="desc">
+      <block wx:if="{{ !descText }}">
+        <slot name="desc"></slot>
+      </block>
+      <block wx:else>
+        {{ descText }}
+      </block>
+    </view>
+  </view>
+  <view class="right">
+    <slot name="right"></slot>
+  </view>
+</view>

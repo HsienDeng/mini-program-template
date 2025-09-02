@@ -1,0 +1,65 @@
+<!--pages/components/register-action/index.wxml-->
+<view class="register-action">
+  <view class="title">欢迎注册</view>
+  <view class="input-item">
+    <g-input
+      model:value="{{ phonenumber }}"
+      placeholder="请输入手机号"
+      border-position="bottom"
+      left-icon="icon-mobile-phone"
+    />
+  </view>
+  <view class="input-item">
+    <g-input
+      model:value="{{ password }}"
+      password
+      placeholder="请输入密码"
+      border-position="bottom"
+      left-icon="icon-lock"
+    />
+  </view>
+  <view class="input-item">
+    <g-input
+      model:value="{{ password2 }}"
+      password
+      placeholder="请确认密码"
+      border-position="bottom"
+      left-icon="icon-lock"
+    />
+  </view>
+  <view class="input-item">
+    <g-input
+      model:value="{{ code }}"
+      placeholder="请输入验证码"
+      border-position="bottom"
+      left-icon="icon-security"
+    >
+      <van-button
+        slot="button"
+        size="mini"
+        type="info"
+        disabled="{{ disabled }}"
+        bindtap="getCodeClick"
+      >
+        {{ codeMs }}
+      </van-button>
+    </g-input>
+  </view>
+  <view class="code-register-button">
+    <van-button
+      type="info"
+      round
+      size="large"
+      bindtap="handleRegisterClick"
+    >注册</van-button>
+  </view>
+  <view class="input-item to-login">
+    已有账号？<text
+      class="active"
+      bindtap="goLogin"
+    >去登陆</text>
+  </view>
+  <view class="register-footer">
+    注册即代表同意<text class="active">XXXXXX《用户协议须知》</text>，并授权使用您的信息以便您统一管理。
+  </view>
+</view>

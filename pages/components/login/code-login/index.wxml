@@ -1,0 +1,38 @@
+<!--components/code-login/index.wxml-->
+<view class="code-login">
+  <view class="input-item">
+    <g-input
+      model:value="{{ username }}"
+      placeholder="请输入手机号"
+      border-position="bottom"
+      left-icon="icon-mobile-phone"
+    />
+  </view>
+  <view class="input-item">
+    <g-input
+      model:value="{{ code }}"
+      placeholder="请输入验证码"
+      border-position="bottom"
+      left-icon="icon-security"
+      class="get-code"
+    >
+      <g-button
+        slot="button"
+        size="mini"
+        type="{{ disabled ? 'default' : 'primary' }}"
+        disabled="{{ disabled }}"
+        bindtap="getCodeClick"
+      >
+        {{ codeMs }}
+      </g-button>
+    </g-input>
+  </view>
+  <view class="w-full code-login-button">
+    <g-button
+      type="primary"
+      round
+      size="large"
+      bindtap="handleLoginClick"
+    >{{ loginButtonText }}</g-button>
+  </view>
+</view>

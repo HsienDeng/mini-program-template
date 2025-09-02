@@ -1,0 +1,24 @@
+.about {
+  padding: 0 20rpx;
+}
+.about .logo-container {
+  font-size: 35rpx;
+  font-weight: 400;
+  color: #212121;
+}
+.about .logo-container.m-t-150 {
+  margin-top: 60rpx;
+}
+.about .logo-container.m-t-20 {
+  margin-top: 20rpx;
+}
+.about .logo-content {
+  width: 165rpx;
+  height: 155rpx;
+  background: var(--color-primary--);
+  border-radius: 36rpx;
+}
+.about .logo-content .image {
+  width: 100rpx;
+  height: 100rpx;
+}

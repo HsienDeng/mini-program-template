@@ -1,0 +1,76 @@
+/* components/hyun-cell/index.wxss */
+.header {
+  position: relative;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  min-height: 88rpx;
+  box-sizing: border-box;
+  background-color: #ffffff;
+  border-bottom: 1px solid #f2f2f2;
+}
+
+.header .content {
+  display: none;
+  align-items: center;
+  font-size: 30rpx;
+}
+
+.header .content-slot:empty + .content {
+  display: flex;
+  flex: 1;
+}
+
+.header .content .iconfont {
+  margin-right: 15rpx;
+  font-size: 40rpx;
+}
+
+.header .content .title,
+.header .content .icon {
+  font-weight: 500;
+  color: #515151;
+}
+
+.header .content .title {
+  width: 100%;
+  
+}
+
+.header .content .icon:not(:empty) + .title {
+  padding-left: 20rpx;
+}
+
+.header .slot:empty + .default {
+  display: flex;
+}
+
+.header .slot {
+  display: flex;
+}
+
+.header .slot .slot-right {
+  display: flex;
+  align-items: center;
+}
+
+.header .slot .slot-right image{
+  width: 50rpx;
+  height: 50rpx;
+}
+
+.header .default {
+  display: none;
+  align-items: center;
+  font-size: 28rpx;
+  color: #777;
+}
+
+.header .default .icon {
+  width: 50rpx;
+  height: 50rpx;
+}
+
+.header-active {
+  background-color: #f2f3f5 !important;
+}

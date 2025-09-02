@@ -1,0 +1,45 @@
+/* components/section/index.wxss */
+.header {
+  position: relative;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 88rpx;
+}
+
+.header .title {
+  font-size: 32rpx;
+  font-weight: 700;
+}
+
+.left-header {
+  padding-left: 30rpx;
+}
+
+.left-header::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 0;
+  margin-top: -16rpx;
+  width: 12rpx;
+  height: 30rpx;
+  background-color: #2C84EF;
+  border-radius: 6rpx;
+}
+
+.header .slot:empty + .default {
+  display: flex;
+}
+
+.header .default {
+  display: none;
+  align-items: center;
+  font-size: 28rpx;
+  color: #777;
+}
+
+.header .default .icon {
+  width: 50rpx;
+  height: 50rpx;
+}

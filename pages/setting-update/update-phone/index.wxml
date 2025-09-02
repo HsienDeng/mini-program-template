@@ -1,0 +1,4 @@
+<!--pages/setting-update/update-phone/index.wxml-->
+<view class="update-phone">
+  <code-login isUpdatePhone="{{ true }}" loginButtonText="绑定手机号" bind:login="bindNewPhone" />
+</view>

@@ -1,0 +1,16 @@
+var style = require("../../../wxs/style.wxs");
+
+function inputStyle(data) {
+  return style([
+    'g-input ',
+    (data.border && !data.borderPosition) ? 'border-input' : '',
+    data.borderRound ? 'border-round' : '',
+    data.borderPosition ? 'input-border-' + data.borderPosition : '',
+    data.focus ? 'input-focus' : '',
+    'custom-class'
+  ])
+}
+
+module.exports = {
+  inputStyle: inputStyle
+}

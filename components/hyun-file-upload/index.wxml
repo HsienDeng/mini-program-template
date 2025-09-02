@@ -1,0 +1,26 @@
+<!--components/hyun-file-upload/index.wxml-->
+<view class="file-upload">
+  <view class="file-list">
+    <view
+      wx:for="{{ tempFiles }}"
+      wx:key="index"
+      class="flex-center item"
+    >
+      <image src="{{ item.tempFilePath }}" />
+      <view
+        class="item-delete flex-center"
+        data-index="{{ index }}"
+        bindtap="handleDeleteFile"
+      >X</view>
+    </view>
+    <view
+      wx:if="{{ tempFiles.length < count  }}"
+      bindtap="handleUploadFile"
+      class="flex-center item file-upload-wrapper"
+    >
+      <view class="file-upload-wrapper-upload w-full h-full flex-center">
+        <text class="iconfont icon-camera"></text>
+      </view>
+    </view>
+  </view>
+</view>

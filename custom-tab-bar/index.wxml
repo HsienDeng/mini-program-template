@@ -1,0 +1,15 @@
+<!--pages/custom-tab-bar/index.wxml-->
+<view wx:if="{{ isShow === true }}" class="custom-tab-bar">
+  <view
+    wx:for="{{ list }}"
+    wx:key="index"
+    class="custom-tab-bar-item {{ selected === item.text ? 'custom-tab-bar-active-item' : '' }}"
+    data-item="{{ item }}"
+    bindtap="onChange"
+  >
+    <view class="custom-tab-bar-item-content">
+      <text class="iconfont {{ item.iconPath }}" style="width: 16px;"></text>
+      {{item.text}}
+    </view>
+  </view>
+</view>

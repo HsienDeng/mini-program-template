@@ -1,0 +1,4 @@
+<!--pages/register/index.wxml-->
+<view class="register">
+  <register-action selectUserType="{{ selectUserType }}" />
+</view>

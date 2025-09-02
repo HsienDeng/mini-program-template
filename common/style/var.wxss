@@ -1,0 +1,21 @@
+page {
+  --color-default--: #ffffff;
+  --color-not-acive--: #C1C1C1;
+  --color-default-text: #212121;
+  --color-not-acive-text: #C1C1C1;
+  --color-primary--: #2c84ef;
+  --color-info--: #05c05f;
+  --color-warning--: #ff976a;
+  --color-danger--: #ee0a24;
+  --color-border--: #f5f6f7;
+
+  /* button */
+  --button-large-font-size: 36rpx;
+  --button-large-height: 90rpx;
+  --button-normal-font-size: 30rpx;
+  --button-normal-height: 80rpx;
+  --button-small-font-size: 70rpx;
+  --button-small-height: 70rpx;
+  --button-mini-font-size: 22rpx;
+  --button-mini-height: 60rpx;
+}

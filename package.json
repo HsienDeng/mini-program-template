@@ -1,0 +1,16 @@
+{
+  "name": "mfs-mini-program",
+  "version": "1.0.0",
+  "description": "",
+  "main": "app.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@vant/weapp": "^1.10.10",
+    "miniprogram-network": "^5.2.0",
+    "miniprogram-request": "^5.2.0"
+  }
+}

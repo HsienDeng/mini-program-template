@@ -1,0 +1,42 @@
+.base-container {
+  padding: 40rpx;
+  width: 100%;
+  height: 100%;
+}
+
+.h-full {
+  height: 100%;
+}
+.w-full {
+  width: 100%;
+}
+.flex {
+  display: flex;
+}
+.flex-center {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.mt-20 {
+  margin-top: 20rpx;
+}
+
+.border-box {
+  box-sizing: border-box;
+}
+
+.text-center {
+  text-align: center;
+}
+.p-20 {
+  padding: 20rpx;
+}
+.ml-15 {
+  margin-left: 15rpx;
+}
+
+.placeholder {
+  color: var(--color-not-acive--)
+}
